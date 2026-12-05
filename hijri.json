@@ -1,11 +1,11 @@
 {
-  "gregorian": "2026-12-05",
-  "hijri": "25 Jumada al-Akhirah 1448",
-  "day": 25,
+  "gregorian": "2026-12-06",
+  "hijri": "26 Jumada al-Akhirah 1448",
+  "day": 26,
   "month": "Jumada al-Akhirah",
   "monthIndex": 6,
   "year": 1448,
-  "raw": "25 Jumada ath-thaniyah 1448",
+  "raw": "26 Jumada ath-thaniyah 1448",
   "source": "jamiat.org.za",
-  "fetchedAt": "2026-12-04T23:59:41+00:00"
+  "fetchedAt": "2026-12-05T23:22:03+00:00"
 }
