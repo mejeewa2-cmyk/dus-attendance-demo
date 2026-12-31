@@ -1,11 +1,11 @@
 {
-  "gregorian": "2026-12-31",
-  "hijri": "21 Rajab 1448",
-  "day": 21,
+  "gregorian": "2027-01-01",
+  "hijri": "22 Rajab 1448",
+  "day": 22,
   "month": "Rajab",
   "monthIndex": 7,
   "year": 1448,
-  "raw": "21 Rajab 1448",
+  "raw": "22 Rajab 1448",
   "source": "jamiat.org.za",
-  "fetchedAt": "2026-12-30T22:51:27+00:00"
+  "fetchedAt": "2026-12-31T22:45:02+00:00"
 }
